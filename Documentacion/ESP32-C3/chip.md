@@ -8,7 +8,7 @@ C3
 
 ## Memoria Flash
 
-Hasta 16MB mediante QSPI
+4MB mediante QSPI
 
 ## Puerto
 
