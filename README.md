@@ -13,4 +13,30 @@ Obtejivos Mínimos:
 - Mostrar un icono de sol o luna según una hora configurada
 - Animación sencilla de entregar girasol (o)
 
+## Componentes
+
+- Microcontrolador ESP32 - C3
+- Cable USB C
+- Pantalla
+
 ## Recursos
+
+[Guía Iniciación Orientada a Programación](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/get-started/index.html)
+
+[Resumen Especificaciones](https://espdocs.cienciaembarcada.com.br/es/series/ESP32-C3)
+
+## Estructura del Proyecto
+
+```bash
+Embeded-Rust/
+├── Documentacion
+│   ├── ESP32-C3
+│   │   ├── chip.md
+│   │   ├── esp32-c3.avif
+│   │   └── ESP32-C3-datasheet.pdf
+│   └── Pantalla
+│       ├── esquema-pantalla.avif
+│       └── pantalla.md
+├── .gitignore
+└── README.md
+```
